@@ -14,8 +14,8 @@
 | :--- | :--- | :--- |
 | [ai_agent_setup](https://github.com/kc9302/ai_agent_setup) | AI 코딩 에이전트의 스킬·도구를 어느 컴퓨터에서나 같게 설치 | 커밋·버전·해시 고정, CI에서 3개 OS의 설치 결과를 비교, 미검증 환경 공개 |
 | [Savvy](https://github.com/kc9302/Savvy) | 인스타그램 저장 목록을 브라우저 안에서만 분류하는 페이지 | 규칙을 고친 뒤 새 표본 100개로 재측정(일치율 52% → 61%), 측정 방법과 한계 공개 |
-| [IRT_Service](https://github.com/kc9302/IRT_Service) | 문항반응이론(3PL) 기반 학생 능력·정답 확률 추정 | 단위 테스트, 표준오차를 수치 미분으로 대조 |
-| [SAKT_Service](https://github.com/kc9302/SAKT_Service) | 지식추적(SAKT) 모델의 학습·지식증류·서빙 | 새 환경 설치부터 테스트까지 확인, 측정하지 않은 항목 공개 |
+| [IRT_Service](https://github.com/kc9302/IRT_Service) | 문항반응이론(3PL) 기반 학생 능력·정답 확률 추정 | 단위 테스트 20개, README 예제 값을 실행 결과와 대조, 발견한 오류를 한계에 공개 |
+| [SAKT_Service](https://github.com/kc9302/SAKT_Service) | 지식추적(SAKT) 모델의 학습·지식증류·서빙 | 새 환경에서 설치와 테스트 확인, 동작하지 않거나 측정하지 않은 부분 공개 |
 
 ---
 
